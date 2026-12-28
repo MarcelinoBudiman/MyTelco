@@ -8,8 +8,8 @@ final class Success<F, T> extends Result<F, T> {
   const Success(this.value);
 }
 
-final class Failure<F, T> extends Result<F, T> {
-  final F error;
+final class Error<F, T> extends Result<F, T> {
+  final F failure;
 
-  const Failure(this.error);
+  const Error(this.failure);
 }
