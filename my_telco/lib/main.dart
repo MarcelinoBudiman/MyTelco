@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
-
+import 'core/DI/injection.dart';
 void main() {
+  configureDependencies();
   runApp(const MyApp());
 }
 
