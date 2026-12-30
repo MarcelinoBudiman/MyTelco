@@ -1,8 +1,7 @@
 
 import 'package:dio/dio.dart';
 import 'package:injectable/injectable.dart';
-
-import '../config/api_config.dart';
+import 'package:my_telco/core/config/env.dart';
 
 @module
 abstract class DioModule {
@@ -21,7 +20,7 @@ abstract class DioModule {
   Dio _createBaseDio() {
 
     return Dio(BaseOptions(
-      baseUrl: ApiConfig.baseUrl,
+      baseUrl: Env.baseUrl,
       connectTimeout: const Duration(seconds: 10),
       receiveTimeout: const Duration(seconds: 15),
       sendTimeout: const Duration(seconds: 10),
